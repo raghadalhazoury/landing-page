@@ -1,0 +1,304 @@
+*{
+    font-family: "Inter",sans-serif;
+}
+.blue-shadow {
+  width: 450px;
+  height: 450px;
+  background-color: #8EADD54D;
+  filter: blur(120px);
+  top: -150px;
+  left: -120px;
+  z-index: -1;
+  pointer-events: none;
+}
+.bg-body-tertiary {
+    background-color: transparent !important;
+
+}
+
+.navbar-toggler{
+  
+    border: none !important;
+}
+.btn-primary{
+    background: #8EADD5 !important;
+
+}
+  
+ .hero-title{
+    max-width:378px;
+    margin-top: 95px;
+    font-size: 40px;
+     color: #272D38;
+ } 
+ .hero-text{
+    max-width: 378px;
+    line-height: 27.5px;
+    padding: 0;
+ }
+ .companies{
+    padding-top: 120px;
+    .companies-box{
+        max-width: 380px;
+        min-height: 86px;
+        background-color: #F6F6F6;
+    }
+         .comp-text{
+            font-size: 14px;
+            color: #667085;
+    }
+ }
+ .sections-wrapper{
+    overflow: hidden;
+    .blue-shadow-2 {
+  width: 450px;
+  height: 450px;
+  background-color: #8EADD54D;
+  filter: blur(120px);
+  top: 280px;
+  right:-250px;
+  z-index: -1;
+  pointer-events: none;
+}
+ }
+ .branding{
+    padding-top: 88px;
+    
+    .brand-title{
+        max-width: 380px !important;
+        font-size: 32px;
+        color: #272D38;
+
+    }
+    .brand-text{
+        max-width: 380px;
+        font-size: 14px;
+        line-height: 27.5px;
+
+    }
+    .arrow{
+        margin-bottom: 24.46px;
+    }
+
+
+}
+ .custome{
+    padding-top: 88px;
+    .custome-title{
+        font-size: 32px;
+    }
+    .custome-text{
+        max-width: 380px;
+        line-height: 27.5px;
+    }
+}
+ 
+ .testimonial{
+     .test-title{
+        max-width: 380px !important;
+        font-size: 32px !important;
+        font-weight: 700 !important; 
+    }
+    
+    .card{
+       
+       height: 334px !important;
+       max-width: 374px;
+        border: 1px solid #DEDCDB80 !important;
+        background-color: #F6F6F6 !important;
+       border-radius: 20px !important;
+    }
+   
+    .card-title{
+        font-size: 18px;
+        font-weight: 400;
+        padding-bottom: 8px;
+        
+    }
+    .card-text{
+        max-width: 281px;
+        font-size: 14px;
+        line-height: 130%;
+    }
+    .carousel-indicators{
+
+        position: relative !important;
+        margin-top: 40px !important;
+    }
+      .carousel-indicators [data-bs-target]{
+         width: 16px !important;
+         height: 16px !important;
+        background-color: transparent !important;
+        border: 3px solid #8EADD5;
+        border-radius: 50% !important;
+      
+    }
+    .carousel-indicators .active{
+        width: 24px !important;
+        height: 24px !important;
+        background-color: #8EADD5 !important;
+    }
+}
+.contact{
+    padding-top: 120px;
+    .container{
+        padding: 56px 35px 0 !important;
+        max-width: 379px !important;
+        max-height: 350px !important;
+        background-color: #F6F6F6;
+        border-radius: 20px;
+    }
+    .contact-title{
+        max-width: 309px !important;
+        font-size: 32px !important;
+    }
+    .contact-text{
+        max-width: 309px;
+        font-size: 16px;
+    }
+    
+}
+ footer{
+    margin-top: 128px;
+    padding-top: 104px !important;
+     .footr-title{
+    margin-bottom: 40px;
+}
+ .footer-column {
+    max-width: 190px;
+ }
+.footer-column h6 {
+    font-size: 18px;
+    line-height: 27.5px;
+    color: #272D38;
+}
+.footer-column p,  .footer-link li a,
+.footer-bottom p {
+    color: #272D38;
+}
+.footer-column p {
+    line-height: 22px;
+}
+.footer-column a {
+    line-height: 100%;
+}
+.footer-bottom p {
+    font-size: 14px;
+}}
+@media (min-width : 992px) {
+   .blue-shadow {
+     max-width: 679px;
+     height: 679px;}
+    .my-text{
+    text-transform: uppercase !important;
+    font-size: 20px;
+    color: #272D38 !important;
+    }
+    .navbar{
+        padding-left: 188px !important;
+
+    }
+    .navbar-nav{
+        font-size: 18px;
+        color: #272D38 !important;
+    }
+    .hero{
+        margin-left: 188px;
+    
+    .hero .container{
+      
+        padding-top: 97px;
+    }
+    .hero-title{
+        max-width: 540px;
+        font-size: 64px ;
+    }
+   
+    .hero-text{
+        max-width: 525px;
+        font-size: 18px  !important;
+     
+    }
+    .heroImg{
+        max-width: 450px;
+        height: 450px;
+    }}
+    .companies{
+        padding-top: 157px;
+        .companies-box{
+            max-width: 915px;
+        }   
+        .box-img{
+           max-width: 163px; 
+           height:40px ;
+        }
+    }
+    .branding{
+        padding-top: 136px;
+        margin-left: 188px;
+        .brand-title{
+            max-width: 435.69px;
+            font-size: 48px;
+        
+        }
+        .brand-text{
+             max-width: 392.22px;
+            font-size: 16px ;
+        }
+        .brand-img{
+            max-width: 450px;
+        }
+    }
+    .custome {
+       margin-top: 136px;
+       margin-left: 188px;
+    .custome-title{
+        font-size:48px !important;
+    }
+    .custome-text{
+        max-width:392.22px !important ;
+
+    }
+    .cust-img{
+        max-width: 450px;
+    }
+ }
+ .testimonial{
+    padding-top: 136px !important;
+      .test-title{
+        max-width: 435.69px;
+        font-size:  48px !important ;
+    }
+ .card{
+    max-width: 345px !important;
+    height: 334px !important;
+ }
+    .card img{
+        width: 129px !important;
+        height: 130PX !important;
+    }
+ }
+ .contact{
+    padding-top: 136px;
+    .contact-img{
+        max-width:450px !important ;
+    }
+    .container{
+         max-width: 1065px !important;
+         min-height:  450px !important;
+    }
+        
+    .contact-title{
+        max-width: 361px !important;
+        font-size: 48px !important;
+    }
+    .contact-text{
+        max-width: 360px !important;
+    }
+}
+footer{
+    .footer-content{
+        padding-left: 183px !important;
+    }
+}
+}
